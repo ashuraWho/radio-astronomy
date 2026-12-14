@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this software by its commit identifier and cite the original sources listed in the README separately."
+title: "Single-dish radio spectroscopy"
+type: software
+authors:
+  - family-names: Anzellotti
+    given-names: Emanuele
+    orcid: "https://orcid.org/0009-0001-3976-3801"
+repository-code: "https://github.com/ashuraWho/radio-astronomy"
+abstract: "Flux-density calibration, baseline subtraction and Doppler velocities for synthetic ON–OFF spectra."
